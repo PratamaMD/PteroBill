@@ -1,0 +1,22 @@
+<?php
+return [
+    'admin_title' => 'Admin Dashboard',
+    'welcome' => 'Welcome, :name!',
+    'overview' => 'Overview',
+    'total_users' => 'Total Users',
+    'active_servers' => 'Active Servers',
+    'unpaid_invoices' => 'Unpaid Invoices',
+    'total_revenue' => 'Total Revenue',
+    'pending_transactions' => 'Pending Transactions',
+    'open_tickets' => 'Open Tickets',
+    'recent_invoices' => 'Recent Invoices',
+    'recent_transactions' => 'Recent Transactions',
+    'monthly_revenue' => 'Monthly Revenue',
+    'my_servers' => 'My Servers',
+    'my_invoices' => 'My Invoices',
+    'my_balance' => 'My Balance',
+    'pending_invoices' => 'Pending Invoices',
+    'new_server' => 'New Server',
+    'order_server' => 'Order Server',
+    'no_servers' => 'You have no servers yet',
+];

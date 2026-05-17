@@ -1,0 +1,20 @@
+<?php
+use Illuminate\Database\Migrations\Migration;
+use Illuminate\Database\Schema\Blueprint;
+use Illuminate\Support\Facades\Schema;
+return new class extends Migration {
+    public function up(): void {
+        Schema::create('roles', function (Blueprint $table) {
+            $table->id();
+            $table->string('name');
+            $table->string('slug')->unique();
+            $table->text('permissions')->nullable();
+            $table->string('color', 7)->default('#3b82f6');
+            $table->string('icon', 50)->nullable();
+            $table->integer('level')->default(0);
+            $table->boolean('status')->default(true);
+            $table->timestamps();
+        });
+    }
+    public function down(): void { Schema::dropIfExists('roles'); }
+};

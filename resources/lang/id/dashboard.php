@@ -1,0 +1,22 @@
+<?php
+return [
+    'admin_title' => 'Dasbor Admin',
+    'welcome' => 'Selamat datang, :name!',
+    'overview' => 'Ringkasan',
+    'total_users' => 'Total Pengguna',
+    'active_servers' => 'Server Aktif',
+    'unpaid_invoices' => 'Tagihan Belum Dibayar',
+    'total_revenue' => 'Total Pendapatan',
+    'pending_transactions' => 'Transaksi Tertunda',
+    'open_tickets' => 'Tiket Terbuka',
+    'recent_invoices' => 'Tagihan Terbaru',
+    'recent_transactions' => 'Transaksi Terbaru',
+    'monthly_revenue' => 'Pendapatan Bulanan',
+    'my_servers' => 'Server Saya',
+    'my_invoices' => 'Tagihan Saya',
+    'my_balance' => 'Saldo Saya',
+    'pending_invoices' => 'Tagihan Tertunda',
+    'new_server' => 'Server Baru',
+    'order_server' => 'Pesan Server',
+    'no_servers' => 'Anda belum memiliki server',
+];
